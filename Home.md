@@ -21,8 +21,6 @@
 [![](https://img.shields.io/badge/Character_Files-角色_设定集-6a6f8c?style=for-the-badge)](./角色设定集) &nbsp;&nbsp; 
 [![](https://img.shields.io/badge/rubbish-可以创私人的_作品集-e09f7d?style=for-the-badge)](./私人作品集) 
 
-[![](https://img.shields.io/badge/Setup_Save-摆阵存档-0000ff?style=for-the-badge)](./摆阵存档) &nbsp;&nbsp; 
-
 <br>
 
 ---
@@ -37,6 +35,19 @@
 [![](https://img.shields.io/badge/Lofter-图文归档（暂无）-2D5315?style=for-the-badge&logo=lofter&logoColor=white)](https://你的链接)
 [![](https://img.shields.io/badge/Twitter-社交媒体（暂无）-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://你的链接)
 
+
+<br>
+
+---
+
+
+### ⛓️ 其他
+
+[![](https://img.shields.io/badge/Setup_Save-摆阵存档-0000ff?style=for-the-badge)](./摆阵存档) &nbsp;&nbsp; 
+
+
+
+<br>
 <br>
 <br>
 
