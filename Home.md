@@ -28,7 +28,7 @@
 ### 📡 外部链接
 
 <!-- Bilibili 按钮 -->
-[![](https://img.shields.io/badge/bilibili-主页跳转-FE7398?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/你的UID)
+[![](https://img.shields.io/badge/bilibili-主页跳转-FE7398?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546867094784782)
 
 <!-- 其他社交平台 (按需保留) -->
 [![](https://img.shields.io/badge/Lofter-图文归档-2D5315?style=for-the-badge&logo=lofter&logoColor=white)](https://你的链接)
