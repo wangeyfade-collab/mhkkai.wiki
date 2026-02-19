@@ -3,14 +3,14 @@
 <!-- 如果你有头像或Logo，替换下面的链接 -->
 <img src="https://placehold.co/150x150/f4f6f8/333?text=Logo" width="120" style="border-radius: 50%;">
 
-# ✦ 角色档案馆 | Character Wiki ✦
+# ✦ 碎片回收站 | Fragment Bin ✦
 
 <!-- 简介区域：使用引用块增加排版层次 -->
-> **"这里存放着我脑海中的世界碎片。"**
+> <i>**"Can you hear me?"**</i>
 >
-> 欢迎来到我的个人 Wiki。
-> 这里收录了 **原创角色 (OC)** 的详细设定履历，
-> 以及基于喜爱作品的 **二创 (Fan Art)** 记录。
+> 你好，我是雾白mhk！
+> 欢迎来到我的Github个人Wiki！<br>
+> 这里了收录我笔下的<u>自设</u>/<u>OC</u>/<u>私设</u>档案，以及灵感记录！
 
 <br>
 
@@ -18,7 +18,7 @@
 ### 📂 档案索引
 
 <!-- 这里的链接请替换为你Wiki内部的页面地址 -->
-[![](https://img.shields.io/badge/OC-原创角色_设定集-6a6f8c?style=for-the-badge)](./原创角色页面) &nbsp;&nbsp; [![](https://img.shields.io/badge/FanArt-二创_作品集-e09f7d?style=for-the-badge)](./二创页面)
+[![](https://img.shields.io/badge/Character_Files-角色_设定集-6a6f8c?style=for-the-badge)](./原创角色页面) &nbsp;&nbsp; [![](https://img.shields.io/badge/rubbish-可以创私人的_作品集-e09f7d?style=for-the-badge)](./二创页面)
 
 <br>
 
@@ -31,13 +31,13 @@
 [![](https://img.shields.io/badge/bilibili-主页跳转-FE7398?style=for-the-badge&logo=bilibili&logoColor=white)](https://space.bilibili.com/3546867094784782)
 
 <!-- 其他社交平台 (按需保留) -->
-[![](https://img.shields.io/badge/Lofter-图文归档-2D5315?style=for-the-badge&logo=lofter&logoColor=white)](https://你的链接)
-[![](https://img.shields.io/badge/Twitter-社交媒体-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://你的链接)
+[![](https://img.shields.io/badge/Lofter-图文归档（暂无）-2D5315?style=for-the-badge&logo=lofter&logoColor=white)](https://你的链接)
+[![](https://img.shields.io/badge/Twitter-社交媒体（暂无）-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://你的链接)
 
 <br>
 <br>
 
 <!-- 底部版权声明 -->
-<small style="color: gray;">© 2024 YourName. All Original Content Reserved.</small>
+<small style="color: gray;">© 2026 霧白mhk. All Original Content Reserved.</small>
 
 </div>
