@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- 如果你有头像或Logo，替换下面的链接 -->
-<img src="https://placehold.co/150x150/f4f6f8/333?text=Logo" width="120" style="border-radius: 50%;">
+<img src="https://github.com/user-attachments/assets/8880dfd8-a82b-4e47-b082-0054849caae3" width="120" style="border-radius: 50%;">
 
 # ✦ 碎片回收站 | Fragment Bin ✦
 
